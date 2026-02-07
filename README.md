@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="mailto:benevans@outlook.com"><img src="https://img.shields.io/badge/Email-benevans%40outlook.com-1e90ff?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/benevans192"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/evans901"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/evans901"><img src="https://img.shields.io/badge/GitHub-Portfolio-24292e?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
