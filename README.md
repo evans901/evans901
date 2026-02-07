@@ -1,15 +1,93 @@
-## Benjamin Evans
-Data & Machine Learning Engineer | MS Computer Science
+<!-- Profile README for evans901 -->
 
-I build data pipelines and machine learning systems with a focus on
-automation, scalability, and real-world evaluation.
+<h1 align="center">Benjamin Evans</h1>
 
-### Featured Projects
-- Spotify Popularity ML (Spark, pipelines, ensembles)
-- Plant Species Classification (CNN vs CLIP)
-- CLIP Film Embeddings (representation learning, clustering)
-- Game AI Search (simulation + evaluation)
+<p align="center">
+  <b>Data & Machine Learning Engineer</b><br>
+  MS Computer Science • Enterprise Analytics • Applied ML
+</p>
 
-### Tech Stack
-Python • SQL • Spark • Pandas • scikit-learn • PyTorch
-ETL • Data Pipelines • Model Evaluation
+<p align="center">
+  <a href="mailto:benevans@outlook.com"><img src="https://img.shields.io/badge/Email-benevans%40outlook.com-1e90ff?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/evans901"><img src="https://img.shields.io/badge/GitHub-Portfolio-24292e?style=flat-square&logo=github&logoColor=white"></a>
+</p>
+
+---
+
+### 🧠 About Me
+
+I’m a **Data & Machine Learning Engineer** with enterprise experience building
+data pipelines, analytics systems, and applied ML solutions.
+Currently working as an **Engineering Systems Analyst at FedEx**, where I
+support large-scale reporting, ETL workflows, and automation.
+
+My focus is on **end-to-end ML systems** — from data ingestion and feature
+engineering to model evaluation and operational use.
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+#### 🎧 Spotify Popularity ML  
+**Spark • ML Pipelines • Feature Engineering**
+
+End-to-end PySpark ML pipelines predicting track popularity using real-world
+Spotify data. Includes feature engineering, ensemble models, and evaluation.
+
+🔗 <a href="https://github.com/evans901/spotify-popularity-ml">View Repository</a>
+
+</td>
+<td width="50%">
+
+#### 🌿 Plant Species Classification  
+**CNNs • CLIP • Model Evaluation**
+
+Compared CNN baselines with CLIP-based approaches on a 30k-image dataset,
+including accuracy, macro-F1, and error analysis.
+
+🔗 <a href="https://github.com/evans901/plant-species-classifier">View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+#### 🎬 CLIP Film Embeddings  
+**Embeddings • Clustering • Visualization**
+
+Generated CLIP embeddings for film frames and explored representation structure
+using UMAP/TSNE, KMeans, and HDBSCAN with interactive visualizations.
+
+🔗 <a href="https://github.com/evans901/clip-film-embeddings">View Repository</a>
+
+</td>
+<td width="50%">
+
+#### ♟️ Game AI – Fox & Hounds  
+**Search • Alpha-Beta • Simulation**
+
+Implemented alpha-beta minimax agents with heuristic evaluation and simulated
+matchups to compare strategies.
+
+🔗 <a href="https://github.com/evans901/game-ai-fox-hounds">View Repository</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🧰 Tech Stack
+
+```text
+Languages:      Python, SQL
+Data & ML:     Spark, Pandas, scikit-learn, PyTorch, CLIP
+Pipelines:     ETL, Feature Engineering, Model Evaluation
+Databases:     SQL Server, Teradata, Oracle
+Tools:         Git, Linux, Power BI
