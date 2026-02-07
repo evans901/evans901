@@ -1,16 +1,15 @@
-## Hi there 👋
+## Benjamin Evans
+Data & Machine Learning Engineer | MS Computer Science
 
-<!--
-**evans901/evans901** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build data pipelines and machine learning systems with a focus on
+automation, scalability, and real-world evaluation.
 
-Here are some ideas to get you started:
+### Featured Projects
+- Spotify Popularity ML (Spark, pipelines, ensembles)
+- Plant Species Classification (CNN vs CLIP)
+- CLIP Film Embeddings (representation learning, clustering)
+- Game AI Search (simulation + evaluation)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+Python • SQL • Spark • Pandas • scikit-learn • PyTorch
+ETL • Data Pipelines • Model Evaluation
