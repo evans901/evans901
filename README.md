@@ -19,7 +19,7 @@
 
 I’m a **Data & Machine Learning Engineer** with enterprise experience building
 data pipelines, analytics platforms, and applied ML solutions. I currently work
-as an **Engineering Systems Analyst at FedEx Express**, supporting large-scale
+as an **Ops Research Scientist at FedEx**, supporting large-scale
 reporting and ETL workflows.
 
 The reporting systems I design and maintain are used **across the entire FedEx
